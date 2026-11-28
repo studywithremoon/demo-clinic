@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>عيادة د. أحمد سامي | باطنة وأمراض مزمنة</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;background:#f6f9fb;color:#1c2b3a;direction:rtl}
+a{text-decoration:none;color:inherit}
+header{position:sticky;top:0;z-index:50;background:#fff;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #dbe6ee;box-shadow:0 1px 6px rgba(0,0,0,.04)}
+.logo{font-size:20px;font-weight:800;color:#0e7c86}
+.wa-top{background:#25D366;color:#08210f;font-weight:700;padding:9px 18px;border-radius:25px;font-size:14px}
+.hero{background:linear-gradient(135deg,#0e7c86,#0a5a62);color:#fff;padding:70px 20px;text-align:center}
+.hero h1{font-size:36px;margin-bottom:10px}
+.hero p{font-size:17px;opacity:.92;max-width:520px;margin:0 auto 24px}
+.btn{display:inline-block;background:#fff;color:#0e7c86;font-weight:800;padding:13px 34px;border-radius:30px;font-size:16px;border:none;cursor:pointer;font-family:inherit}
+section{padding:50px 20px;max-width:920px;margin:0 auto}
+h2.sec{font-size:26px;color:#0e7c86;text-align:center;margin-bottom:8px}
+.sub{text-align:center;color:#5b7183;margin-bottom:28px;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.svc{background:#fff;border:1px solid #dbe6ee;border-radius:14px;padding:20px}
+.svc h3{font-size:16px;color:#0e7c86;margin-bottom:6px}
+.svc p{font-size:14px;color:#45596b;line-height:1.7}
+.form{background:#fff;border:1px solid #dbe6ee;border-radius:16px;padding:26px;max-width:520px;margin:0 auto}
+.form label{display:block;font-size:14px;font-weight:700;margin:14px 0 6px;color:#1c2b3a}
+.form input,.form select{width:100%;padding:11px 14px;border:1px solid #c4d4e0;border-radius:10px;font-size:15px;font-family:inherit;background:#fbfdfe}
+.form .btn{width:100%;margin-top:20px;background:#0e7c86;color:#fff}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.card{background:#fff;border:1px solid #dbe6ee;border-radius:14px;padding:20px;text-align:center}
+.card h3{color:#0e7c86;margin-bottom:8px;font-size:16px}.card p{color:#45596b;font-size:15px;line-height:1.8}
+footer{text-align:center;padding:28px 20px;color:#8296a6;font-size:13px;border-top:1px solid #dbe6ee}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">عيادة د. أحمد سامي</div>
+  <a class="wa-top" href="https://wa.me/201223352462?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%83%D8%B4%D9%81">احجز واتساب</a>
+</header>
+<div class="hero">
+  <h1>باطنة وأمراض مزمنة</h1>
+  <p>كشف دقيق ومتابعة مستمرة لمرضى الضغط والسكر والقولون والغدد. احجز كشفك أونلاين في أقل من دقيقة.</p>
+  <a class="btn" href="#book">احجز كشفك</a>
+</div>
+<section>
+  <h2 class="sec">خدمات العيادة</h2>
+  <p class="sub"></p>
+  <div class="grid">
+    <div class="svc"><h3>كشف عام</h3><p>فحص شامل وتشخيص مع خطة علاج واضحة — ٢٠٠ ج</p></div>
+    <div class="svc"><h3>متابعة الضغط والسكر</h3><p>برنامج متابعة شهري بقياسات منتظمة — ١٥٠ ج</p></div>
+    <div class="svc"><h3>رسم قلب</h3><p>رسم قلب فوري داخل العيادة مع قراءة النتيجة — ١٠٠ ج</p></div>
+    <div class="svc"><h3>استشارة أونلاين</h3><p>مكالمة فيديو مع الدكتور من بيتك — ١٢٠ ج</p></div>
+  </div>
+</section>
+<section id="book">
+  <h2 class="sec">احجز كشفك</h2>
+  <p class="sub">املأ البيانات وهيوصلنا طلبك واتساب على طول</p>
+  <form class="form" onsubmit="return go(event)">
+    <label>الاسم</label><input id="nm" required placeholder="اكتب اسمك">
+    <label>رقم الموبايل</label><input id="ph" required placeholder="01xxxxxxxxx" inputmode="tel">
+    <label>نوع الكشف</label><select id="tp"><option>كشف عام</option><option>متابعة ضغط وسكر</option><option>رسم قلب</option><option>استشارة أونلاين</option></select>
+    <label>اليوم المناسب</label><select id="dy"><option>السبت</option><option>الأحد</option><option>الاثنين</option><option>الثلاثاء</option><option>الأربعاء</option><option>الخميس</option></select>
+    <button class="btn" type="submit">ابعت الحجز واتساب</button>
+  </form>
+</section>
+<section>
+  <h2 class="sec">مواعيدنا ومكاننا</h2>
+  <p class="sub"></p>
+  <div class="info">
+    <div class="card"><h3>المواعيد</h3><p>السبت للخميس<br>٤ م لـ ١٠ م</p></div>
+    <div class="card"><h3>العنوان</h3><p>٢٢ شارع عدنان المالكي<br>المنيا — الدور الأول</p></div>
+    <div class="card"><h3>للحجز والاستفسار</h3><p>واتساب أو تليفون<br>01223352462</p></div>
+  </div>
+</section>
+<footer>عيادة د. أحمد سامي © ٢٠٢٦ — موقع تجريبي، الاسم والتخصص والمواعيد بيتغيروا حسب طلب العميل</footer>
+<script>
+function go(e){e.preventDefault();
+const t='السلام عليكم، حجز كشف:\nالاسم: '+document.getElementById('nm').value+'\nالموبايل: '+document.getElementById('ph').value+'\nالنوع: '+document.getElementById('tp').value+'\nاليوم: '+document.getElementById('dy').value;
+window.open('https://wa.me/201223352462?text='+encodeURIComponent(t),'_blank');return false}
+</script>
+</body>
+</html>
